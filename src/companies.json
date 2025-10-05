@@ -1,0 +1,18 @@
+[
+  { "id": 1, "name": "Google", "location": "USA", "industry": "Technology", "employees": 2000 },
+  { "id": 2, "name": "Microsoft", "location": "USA", "industry": "Technology", "employees": 1800 },
+  { "id": 3, "name": "Apple", "location": "USA", "industry": "Technology", "employees": 1500 },
+  { "id": 4, "name": "Amazon", "location": "USA", "industry": "Retail", "employees": 2200 },
+  { "id": 5, "name": "Facebook", "location": "USA", "industry": "Technology", "employees": 1200 },
+  { "id": 6, "name": "TCS", "location": "India", "industry": "Technology", "employees": 3000 },
+  { "id": 7, "name": "Infosys", "location": "India", "industry": "Technology", "employees": 2800 },
+  { "id": 8, "name": "Wipro", "location": "India", "industry": "Technology", "employees": 2500 },
+  { "id": 9, "name": "Accenture", "location": "Global", "industry": "Finance", "employees": 3500 },
+  { "id": 10, "name": "Toyota", "location": "Japan", "industry": "Automobile", "employees": 2000 },
+  { "id": 11, "name": "Honda", "location": "Japan", "industry": "Automobile", "employees": 1800 },
+  { "id": 12, "name": "Samsung", "location": "South Korea", "industry": "Electronics", "employees": 2200 },
+  { "id": 13, "name": "Sony", "location": "Japan", "industry": "Electronics", "employees": 1500 },
+  { "id": 14, "name": "Netflix", "location": "USA", "industry": "Entertainment", "employees": 1000 },
+  { "id": 15, "name": "ShopEase", "location": "UK", "industry": "Retail", "employees": 1300 }
+]
+
